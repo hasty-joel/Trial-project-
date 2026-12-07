@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123c70">
+    <meta name="description" content="Find medical, maternity, child health and specialist services at Ntinda Hospital Limited.">
+    <title>Ntinda Hospital Limited | Healthcare for every generation</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="brand-banner">
+      <a href="#home" aria-label="Ntinda Hospital Limited home">
+        <img src="assets/ntinda-hospital-banner.svg" alt="Ntinda Hospital Limited" width="1800" height="240">
+      </a>
+    </div>
+    <header class="site-header">
+      <div class="utility-bar">
+        <div class="container utility-inner">
+          <a class="emergency-link" href="tel:+256702124827"><span class="pulse-dot" aria-hidden="true"></span> Call us: +256 702 124 827</a>
+          <span class="wait-status"><span class="status-dot" aria-hidden="true"></span> Urgent care wait times: contact us to confirm</span>
+          <div class="utility-links">
+            <a href="#patient-resources" aria-label="Patient portal details to be added">Patient portal <span class="coming-soon">details needed</span></a>
+            <a href="#patient-resources" aria-label="Online bill payment details to be added">Pay a bill <span class="coming-soon">details needed</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="main-header">
+        <div class="container header-inner">
+          <a class="brand" href="#home" aria-label="Ntinda Hospital Limited home">
+            <span class="brand-text">NTINDA <strong>HOSPITAL</strong><small>LIMITED</small></span>
+          </a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="sr-only">Toggle navigation</span><span></span><span></span>
+          </button>
+          <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
+            <a href="#doctors">Find a doctor</a>
+            <a href="#locations">Locations &amp; urgent care</a>
+            <a href="#services">Conditions &amp; treatments</a>
+            <a href="#patient-resources">Patients &amp; visitors</a>
+            <a href="#about">About us</a>
+            <a class="button button-book" href="#appointment">Book an appointment <span aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-backdrop">
+          <img src="assets/ntinda-hospital-building.png" alt="Exterior of Ntinda Hospital Limited in Kampala">
+        </div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-mark">+</span> NTINDA HOSPITAL LIMITED</p>
+            <p class="motto">We care and God heals</p>
+            <h1>Healthcare for<br>every <em>generation.</em></h1>
+            <p class="hero-intro">From everyday health needs to life's important moments, find care for you and your family at Ntinda Hospital.</p>
+            <form class="care-search" id="care-search-form" role="search">
+              <label class="sr-only" for="care-search">Search doctors, specialties, conditions, or locations</label>
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="care-search" name="q" type="search" placeholder="Search doctors, specialties, conditions, or locations" autocomplete="off">
+              <button type="submit">Search</button>
+            </form>
+            <p class="search-note" id="search-status" aria-live="polite">Search the services currently listed on this page.</p>
+            <div class="hero-buttons">
+              <a class="button button-blue" href="#doctors">See our doctors <span aria-hidden="true">→</span></a>
+              <a class="button button-outline" href="#contact"><span class="button-icon" aria-hidden="true">☎</span> Contact us</a>
+            </div>
+            <div class="hero-quicklinks">
+              <a href="#emergency">Emergency services <span aria-hidden="true">→</span></a>
+              <a href="#services">Browse all services <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <p class="hero-photo-caption">YOUR HEALTH,<br><strong>YOUR PRIORITY.</strong></p>
+          </div>
+        </div>
+        <div class="container hero-foot">
+          <span><i aria-hidden="true"></i> A range of services for individuals and families</span>
+          <a href="#quick-care">Find the right care <b aria-hidden="true">↓</b></a>
+        </div>
+      </section>
+
+      <section class="quick-care" id="quick-care" aria-label="Quick access to care">
+        <div class="container quick-grid">
+          <a class="quick-card quick-emergency" href="#emergency">
+            <span class="quick-icon" aria-hidden="true">✚</span><span><strong>Emergency room</strong><small>Accident &amp; emergency care</small></span><b aria-hidden="true">↗</b>
+          </a>
+          <a class="quick-card" href="#services">
+            <span class="quick-icon" aria-hidden="true">⌖</span><span><strong>Urgent care</strong><small>Ask about current availability</small></span><b aria-hidden="true">↗</b>
+          </a>
+          <a class="quick-card" href="#contact">
+            <span class="quick-icon" aria-hidden="true">⌁</span><span><strong>Virtual visits</strong><small>Contact us to confirm availability</small></span><b aria-hidden="true">↗</b>
+          </a>
+          <a class="quick-card" href="#contact">
+            <span class="quick-icon" aria-hidden="true">◈</span><span><strong>Lab &amp; imaging</strong><small>Contact us to confirm services</small></span><b aria-hidden="true">↗</b>
+          </a>
+        </div>
+      </section>
+
+      <section class="centers section-space" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule"></span> Conditions &amp; treatments</p>
+              <h2>Explore care<br>for <em>your needs.</em></h2>
+            </div>
+            <div class="section-aside">
+              <p>Explore services currently provided by Ntinda Hospital Limited. Contact the hospital to confirm clinician availability and details for a specific service.</p>
+              <a class="inline-link" href="#service-directory">View all services <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="featured-grid">
+            <a class="featured-card featured-maternity" href="#service-directory" data-service-link="maternity antenatal postnatal neonatal gynecology obstetrics">
+              <span class="featured-index">01 / FAMILY CARE</span><span class="featured-icon" aria-hidden="true">♡</span>
+              <h3>Maternity &amp;<br>women's health</h3><p>Gynecology, obstetrics, antenatal and postnatal care.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="featured-card featured-child" href="#service-directory" data-service-link="pediatrics neonatal immunization">
+              <span class="featured-index">02 / CHILD HEALTH</span><span class="featured-icon" aria-hidden="true">✳</span>
+              <h3>Care for<br>little ones</h3><p>Pediatric, neonatal and immunization services.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="featured-card featured-surgery" href="#service-directory" data-service-link="surgery">
+              <span class="featured-index">03 / TREATMENT</span><span class="featured-icon" aria-hidden="true">✚</span>
+              <h3>Surgery &amp;<br>recovery</h3><p>Surgical care and physiotherapy services.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="featured-card featured-general" href="#service-directory" data-service-link="internal medicine outpatient inpatient dental eye ent">
+              <span class="featured-index">04 / EVERYDAY HEALTH</span><span class="featured-icon" aria-hidden="true">⌕</span>
+              <h3>Everyday &amp;<br>specialist care</h3><p>Internal medicine, dental, eye clinic, ENT and more.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="directory section-space" id="service-directory">
+        <div class="container">
+          <div class="directory-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule"></span> Service directory</p>
+              <h2>Find a <em>service.</em></h2>
+            </div>
+            <div class="directory-controls">
+              <label class="sr-only" for="directory-filter">Filter services by name</label>
+              <input id="directory-filter" type="search" placeholder="Filter services">
+              <span id="directory-count" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="directory-layout">
+            <aside class="directory-sidebar">
+              <p>Browse by care type</p>
+              <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All services <span>18</span></button>
+              <button class="filter-chip" type="button" data-filter="specialist" aria-pressed="false">Medical &amp; specialist</button>
+              <button class="filter-chip" type="button" data-filter="family" aria-pressed="false">Maternity &amp; child</button>
+              <button class="filter-chip" type="button" data-filter="access" aria-pressed="false">Hospital &amp; home care</button>
+              <div class="directory-note"><strong>Looking for a doctor?</strong><p>Our clinician profiles are not published yet. Contact the hospital to ask about providers and availability.</p><a href="#contact">Contact the hospital <span aria-hidden="true">→</span></a></div>
+            </aside>
+            <div class="directory-results">
+              <div class="service-results">
+                <a class="service-result" href="#contact" data-category="specialist" data-search="internal medicine internal adult"><span class="result-icon">01</span><span><strong>Internal medicine</strong><small>Medical care for adult health needs</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="surgery surgical"><span class="result-icon">02</span><span><strong>Surgery</strong><small>Surgical services</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="dental dentistry teeth"><span class="result-icon">03</span><span><strong>Dental services</strong><small>Oral and dental health</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="ent ear nose throat"><span class="result-icon">04</span><span><strong>ENT</strong><small>Ear, nose and throat services</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="eye ophthalmology vision clinic"><span class="result-icon">05</span><span><strong>Eye clinic / ophthalmology</strong><small>Eye health services</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="physiotherapy rehab movement recovery"><span class="result-icon">06</span><span><strong>Physiotherapy</strong><small>Movement and recovery support</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="specialised specialized services"><span class="result-icon">07</span><span><strong>Specialised services</strong><small>Additional care for specific needs</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="specialist" data-search="immunization immunisation vaccination"><span class="result-icon">08</span><span><strong>Immunization</strong><small>Immunization services for families</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="family" data-search="gynecology gynaecology obstetrics women's health maternity"><span class="result-icon">09</span><span><strong>Gynecology &amp; obstetrics</strong><small>Women's health and pregnancy care</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="family" data-search="antenatal pregnancy prenatal"><span class="result-icon">10</span><span><strong>Antenatal care</strong><small>Care and support during pregnancy</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="family" data-search="postnatal postpartum after birth"><span class="result-icon">11</span><span><strong>Postnatal care</strong><small>Support after birth</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="family" data-search="neonatal newborn baby"><span class="result-icon">12</span><span><strong>Neonatal care</strong><small>Care for newborns</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="family" data-search="pediatrics paediatrics children child"><span class="result-icon">13</span><span><strong>Pediatrics</strong><small>Medical care for children</small></span><b>↗</b></a>
+                <a class="service-result" href="#emergency" data-category="access" data-search="accident emergency urgent"><span class="result-icon">14</span><span><strong>Accident &amp; emergency</strong><small>Urgent medical needs</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="access" data-search="outpatient clinic visits"><span class="result-icon">15</span><span><strong>Outpatient care</strong><small>Care without an overnight stay</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="access" data-search="inpatient hospital stay"><span class="result-icon">16</span><span><strong>Inpatient care</strong><small>Care during a hospital stay</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="access" data-search="bedside nursing nurse"><span class="result-icon">17</span><span><strong>Bedside nursing</strong><small>Nursing support at the bedside</small></span><b>↗</b></a>
+                <a class="service-result" href="#contact" data-category="access" data-search="home visits home care"><span class="result-icon">18</span><span><strong>Home visits</strong><small>Care at home</small></span><b>↗</b></a>
+              </div>
+              <p class="no-results" id="no-results" hidden>No matching services found. Try another search or choose a different care type.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-space" id="about">
+        <div class="container about-layout">
+          <div class="about-visual">
+            <img src="assets/ntinda-hospital-logo.jpg" alt="" width="3222" height="1354">
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> About Ntinda Hospital</p>
+            <h2>Care that supports<br><em>the whole family.</em></h2>
+            <p>Ntinda Hospital Limited offers a broad range of medical, maternity, child health and specialist services, with outpatient, inpatient and home visit care.</p>
+            <p>This site brings those services together so patients and families can find information and plan what to ask their care team.</p>
+            <a class="inline-link" href="#service-directory">Explore our service directory <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="container about-facts">
+          <article><span>OUR MISSION</span><p>Official mission statement to be provided by the hospital.</p></article>
+          <article><span>OUR VISION</span><p>Official vision statement to be provided by the hospital.</p></article>
+          <article><span>LEADERSHIP &amp; BOARD</span><p>Leadership names, roles and board information to be confirmed.</p></article>
+        </div>
+      </section>
+
+      <section class="trust section-space" id="quality">
+        <div class="container trust-layout">
+          <div class="trust-copy">
+            <p class="eyebrow eyebrow-on-blue"><span class="eyebrow-rule"></span> Trust &amp; transparency</p>
+            <h2>Your care deserves<br><em>clear information.</em></h2>
+            <p>We want patients and families to make informed decisions. Verified quality data, accreditation information and patient stories can be added here when approved by the hospital.</p>
+            <a class="button button-white" href="#contact">Ask us a question <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="trust-list">
+            <article><span class="trust-number">01</span><div><h3>Accreditations</h3><p>Official certifications and awards to be confirmed.</p></div><span class="trust-mark">+</span></article>
+            <article><span class="trust-number">02</span><div><h3>Quality &amp; safety</h3><p>Verified clinical outcomes and safety information to be published.</p></div><span class="trust-mark">+</span></article>
+            <article><span class="trust-number">03</span><div><h3>Patient experience</h3><p>Patient feedback and stories to be shared with permission.</p></div><span class="trust-mark">+</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="patient-resources section-space" id="patient-resources">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span class="eyebrow-rule"></span> Patients &amp; visitors</p><h2>Here to help at<br><em>every step.</em></h2></div>
+            <p class="section-aside resource-intro">Planning a visit, supporting someone in hospital or following up after care? Start with these patient resources.</p>
+          </div>
+          <div class="resource-grid">
+            <article class="resource-card">
+              <span class="resource-step">BEFORE YOUR VISIT</span><span class="resource-icon" aria-hidden="true">01</span>
+              <h3>Plan ahead</h3>              <p>Check what to bring and ask about registration, accepted insurance, financial assistance and cost estimates.</p>
+              <span class="resource-foot">Confirm details with the hospital</span>
+            </article>
+            <article class="resource-card">
+              <span class="resource-step">DURING YOUR STAY</span><span class="resource-icon" aria-hidden="true">02</span>
+              <h3>While you're here</h3><p>Ask the care team about visitor guidance, amenities, spiritual care and interpreter services.</p>
+              <span class="resource-foot">Visiting information to be confirmed</span>
+            </article>
+            <article class="resource-card">
+              <span class="resource-step">AFTER YOUR VISIT</span><span class="resource-icon" aria-hidden="true">03</span>
+              <h3>Next steps</h3><p>Contact the hospital for medical records, billing questions, insurance support or to share feedback.</p>
+              <span class="resource-foot">Contact details to be added</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="doctor-location section-space" id="doctors">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span class="eyebrow-rule"></span> Meet the care team</p><h2>See a <em>doctor.</em></h2></div>
+            <p class="section-aside">Ask about a clinician or appointment using the contact links below. Contact us to confirm current availability.</p>
+          </div>
+          <div class="doctor-grid">
+            <article class="doctor-card">
+              <img class="doctor-portrait" src="assets/doctor-louis.png" alt="Portrait of Dr Louis">
+              <div class="doctor-info"><span class="doctor-specialty">OBSTETRICS &amp; GYNAECOLOGY</span><h3>Dr Louis</h3><a class="doctor-action" href="mailto:ntindahospitallim@gmail.com?subject=Appointment%20enquiry%20for%20Dr%20Louis">Ask about Dr Louis <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="doctor-card">
+              <img class="doctor-portrait" src="assets/doctor-sheena.png" alt="Portrait of Dr Sheena">
+              <div class="doctor-info"><span class="doctor-specialty">ORTHOPAEDICS</span><h3>Dr Sheena</h3><a class="doctor-action" href="mailto:ntindahospitallim@gmail.com?subject=Appointment%20enquiry%20for%20Dr%20Sheena">Ask about Dr Sheena <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="doctor-card">
+              <img class="doctor-portrait" src="assets/doctor-isaac.png" alt="Portrait of Dr Isaac">
+              <div class="doctor-info"><span class="doctor-specialty">GENERAL PRACTITIONER</span><h3>Dr Isaac</h3><a class="doctor-action" href="mailto:ntindahospitallim@gmail.com?subject=Appointment%20enquiry%20for%20Dr%20Isaac">Ask about Dr Isaac <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="doctor-card">
+              <img class="doctor-portrait" src="assets/doctor-moreen.png" alt="Portrait of Dr Moreen">
+              <div class="doctor-info"><span class="doctor-specialty">GENERAL PRACTITIONER</span><h3>Dr Moreen</h3><a class="doctor-action" href="mailto:ntindahospitallim@gmail.com?subject=Appointment%20enquiry%20for%20Dr%20Moreen">Ask about Dr Moreen <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="doctor-card">
+              <img class="doctor-portrait" src="assets/doctor-mark.png" alt="Portrait of Dr Mark">
+              <div class="doctor-info"><span class="doctor-specialty">PHYSIOTHERAPY</span><h3>Dr Mark</h3><a class="doctor-action" href="mailto:ntindahospitallim@gmail.com?subject=Appointment%20enquiry%20for%20Dr%20Mark">Ask about Dr Mark <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="doctor-card">
+              <img class="doctor-portrait" src="assets/doctor-becky.png" alt="Portrait of Sr Becky">
+              <div class="doctor-info"><span class="doctor-specialty">SURGEON</span><h3>Sr Becky</h3><a class="doctor-action" href="mailto:ntindahospitallim@gmail.com?subject=Appointment%20enquiry%20for%20Sr%20Becky">Ask about Sr Becky <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+          <div class="directory-panels location-only">
+            <article class="directory-panel location-panel" id="locations">
+              <div class="location-copy">
+                <span class="panel-label">LOCATIONS &amp; URGENT CARE</span>
+                <h2>Ntinda Hospital<br><em>Limited.</em></h2>
+                <p>Located on Ntinda Kigowa Road in Kampala, Uganda. Use Google Maps to plan your route, and contact us to confirm visiting hours and available services.</p>
+                <a class="inline-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ntinda+Hospital+Limited%2C+Ntinda+Kigowa+Road%2C+Kampala%2C+Uganda" target="_blank" rel="noopener noreferrer">Get directions on Google Maps <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="location-map">
+                <iframe title="Google Maps showing Ntinda Hospital Limited on Ntinda Kigowa Road in Kampala" src="https://maps.google.com/maps?q=Ntinda%20Hospital%20Limited%2C%20Ntinda%20Kigowa%20Road%2C%20Kampala%2C%20Uganda&amp;z=15&amp;output=embed" loading="eager" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="community section-space" id="community">
+        <div class="container community-layout">
+          <div class="community-intro">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> Community &amp; health education</p>
+            <h2>Wellbeing starts<br><em>with knowledge.</em></h2>
+            <p>Health articles, screening events and community updates will appear here as they are published by the hospital.</p>
+          </div>
+          <div class="community-cards">
+            <article class="community-card"><span>HEALTH EDUCATION</span><h3>Pregnancy and maternity care</h3><p>Explore the maternity services available at Ntinda Hospital.</p><a href="#services" aria-label="Explore maternity services">Explore services <b>→</b></a></article>
+            <article class="community-card"><span>FAMILY HEALTH</span><h3>Care for children</h3><p>Find pediatric, neonatal and immunization services.</p><a href="#services" aria-label="Explore child health services">Explore services <b>→</b></a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="appointment section-space" id="appointment">
+        <div class="container appointment-inner">
+          <div class="appointment-symbol" aria-hidden="true">+</div>
+          <div><p class="eyebrow eyebrow-on-blue"><span class="eyebrow-rule"></span> Make your next step</p><h2>Ready to find care?</h2><p>Call or email our team to ask about an appointment with a doctor.</p></div>
+          <div class="appointment-actions">
+            <a class="button button-white" href="#doctors">Ask a doctor <span aria-hidden="true">↗</span></a>
+            <a class="button button-appointment-contact" href="tel:+256702124827"><span aria-hidden="true">☎</span> Call us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-space" id="contact-actions">
+        <div class="container contact-layout">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> Contact Ntinda Hospital</p>
+            <h2>We're here<br><em>to help.</em></h2>
+            <p>Talk to us about appointments, our services or how to find the right care for you.</p>
+          </div>
+          <div class="contact-action-buttons">
+            <a class="button button-blue" href="#contact">Contact us <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#doctors"><span aria-hidden="true">♧</span> See a doctor</a>
+            <a class="text-button" href="#doctors">Ask a doctor <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="emergency-band" id="emergency">
+        <div class="container emergency-inner"><span class="emergency-symbol" aria-hidden="true">!</span><p><strong>Medical emergency?</strong> For immediate emergency help, go to the nearest emergency department. Contact details below are for hospital enquiries.</p><a href="#contact">Contact details <span aria-hidden="true">→</span></a></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a href="#home" aria-label="Ntinda Hospital Limited home"><img src="assets/ntinda-hospital-logo.jpg" alt="Ntinda Hospital Limited" width="3222" height="1354"></a>
+          <p>Healthcare for every generation.</p>
+        </div>
+        <div class="footer-column"><h2>Explore</h2><a href="#doctors">Find a doctor</a><a href="#locations">Locations &amp; urgent care</a><a href="#services">Services &amp; specialties</a><a href="#patient-resources">Patients &amp; visitors</a></div>
+        <div class="footer-column"><h2>About</h2><a href="#about">About Ntinda Hospital</a><a href="#quality">Quality &amp; safety information</a><a href="#community">Health education</a><span>Careers, education and newsroom details to be added</span></div>
+        <div class="footer-column"><h2>Patient information</h2><a href="#patient-resources">Before your visit</a><a href="#patient-resources">Medical records &amp; billing</a><span>Privacy, data protection and patient rights policy to be reviewed</span><span>Volunteering and donations details to be added</span></div>
+      </div>
+      <div class="container footer-contact" id="contact">
+        <div class="footer-contact-heading"><span class="eyebrow-rule"></span><span>CONTACT NTINDA HOSPITAL LIMITED</span></div>
+        <div class="footer-contact-card">
+          <div class="footer-contact-copy">
+            <strong>We care and God heals</strong>
+            <span>We're here to help you find care.</span>
+            <a class="hours-service-badge" href="mailto:ntindahospitallim@gmail.com?subject=24%20hour%20service%20enquiry" aria-label="Send a message about Ntinda Hospital's 24-hour service">
+              <span class="hours-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg></span>
+              <span class="hours-service-label">24 HRS SERVICE</span>
+            </a>
+          </div>
+          <div class="footer-contact-methods">
+            <a href="tel:+256702124827"><span class="contact-method-icon" aria-hidden="true">☎</span><span><small>CALL US</small>+256 702 124 827</span></a>
+            <a href="tel:+256777305433"><span class="contact-method-icon" aria-hidden="true">☎</span><span><small>CALL US</small>+256 777 305 433</span></a>
+            <a href="mailto:ntindahospitallim@gmail.com"><span class="contact-method-icon" aria-hidden="true">✉</span><span><small>EMAIL US</small>ntindahospitallim@gmail.com</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="current-year"></span> Ntinda Hospital Limited</span>
+        <span class="creator-credit">By Ihunde Rebecca, YoungDevelopers Tech Group Uganda: <a href="mailto:ihunderebecca90@gmail.com">ihunderebecca90@gmail.com</a></span>
+        <span>Privacy, legal and social links require hospital confirmation.</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+    <div class="quick-ask-widget">
+      <section class="quick-ask-panel" id="quick-ask-panel" role="dialog" aria-labelledby="quick-ask-title" aria-modal="false" hidden>
+        <header class="quick-ask-header">
+          <div>
+            <h2 id="quick-ask-title">Quick Ask</h2>
+            <p>Ntinda Hospital website guide</p>
+          </div>
+          <button class="quick-ask-close" type="button" aria-label="Close Quick Ask">×</button>
+        </header>
+        <div class="quick-ask-messages" id="quick-ask-messages" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="quick-ask-message assistant">
+            <p>Hello! Ask me about doctors, services, appointments, contact details, or directions.</p>
+          </div>
+        </div>
+        <div class="quick-ask-suggestions" aria-label="Suggested questions">
+          <button type="button" data-quick-ask="Which doctors are listed?">Doctors</button>
+          <button type="button" data-quick-ask="What services are listed?">Services</button>
+          <button type="button" data-quick-ask="How do I get directions?">Directions</button>
+          <button type="button" data-quick-ask="How can I contact the hospital?">Contact</button>
+        </div>
+        <form class="quick-ask-form" id="quick-ask-form">
+          <label class="sr-only" for="quick-ask-input">Ask a question about Ntinda Hospital</label>
+          <input id="quick-ask-input" name="question" type="text" maxlength="240" placeholder="Type your question…" autocomplete="off" required>
+          <button type="submit" aria-label="Send question">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+          </button>
+        </form>
+        <p class="quick-ask-note">Local website guide; questions stay in this browser. Not medical advice. For emergencies, go to the nearest emergency department.</p>
+      </section>
+      <button class="quick-ask-toggle" type="button" aria-expanded="false" aria-controls="quick-ask-panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg>
+        <span>Quick Ask</span>
+      </button>
+    </div>
+  </body>
+</html>
