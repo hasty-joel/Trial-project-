@@ -37,7 +37,7 @@ def build_site_html() -> str:
 
 
 st.set_page_config(
-    page_title="Ntinda Hospital Limited",
+    page_title="Ntinda Hospital in Kampala | Ntinda Hospital Limited",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
